@@ -42,7 +42,7 @@ app.UseSentryTracing(); // 啟用 Sentry 追蹤
   "DiagnosticLevel": "Warning",
   "TracesSampleRate": 1.0,
   "DefaultTags": {
-    "ServiceName": "EasySentry-WebApi(local)",
+    "ServiceName": "ghlearning-easysentry-webapi-local",
     "Describe": "Gordon Hung Learning  Easy Sentry"
   }
 }
