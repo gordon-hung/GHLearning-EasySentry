@@ -1,47 +1,77 @@
-# GHLearning-EasySentry
-[![GitHub Actions GHLearning-EasySentry](https://github.com/gordon-hung/GHLearning-EasySentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/GHLearning-EasySentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/GHLearning-EasySentry)
-## ASP.NET Core
-#### Learn about Sentry's .NET integration with ASP.NET Core.
-Sentry provides an integration with ASP.NET Core through the [Sentry.AspNetCore](https://www.nuget.org/packages/Sentry.AspNetCore) NuGet package.
+# ghlearning-easysentry
 
-## Features
-In addition to capturing errors, you can monitor interactions between multiple services or applications by enabling [tracing](https://docs.sentry.io/concepts/key-terms/tracing/).
-Select which Sentry features you'd like to install in addition to Error Monitoring to get the corresponding installation and configuration instructions below.
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry)
 
-## Install
-```
-Install-Package Sentry.AspNetCore -Version 5.5.1
-```
+**English** | [繁體中文](README.zh-TW.md)
 
-## Initialize
-```
-builder.WebHost.UseSentry(); // Initialize Sentry
+An ASP.NET Core Web API that shows how to integrate **Sentry** for error monitoring and tracing, with correlation IDs attached to every event.
+
+## ASP.NET Core and Sentry
+
+Sentry integrates with ASP.NET Core through the [Sentry.AspNetCore](https://www.nuget.org/packages/Sentry.AspNetCore) NuGet package. Besides capturing errors, you can monitor interactions between services by enabling [tracing](https://docs.sentry.io/concepts/key-terms/tracing/).
+
+### Install
+
+```shell
+dotnet add package Sentry.AspNetCore
 ```
 
-## Tracing
-```
-app.UseSentryTracing(); // Use Sentry Tracing
+### Initialize
+
+```csharp
+builder.WebHost.UseSentry(); // initialize Sentry
 ```
 
-## Configure
+### Tracing
+
+```csharp
+app.UseSentryTracing(); // enable Sentry tracing
 ```
-  "Sentry": {
-    "Dsn": "",
-    "SendDefaultPii": true,
-    "MaxRequestBodySize": "Always",
-    "MinimumBreadcrumbLevel": "Debug",
-    "MinimumEventLevel": "Information",
-    "AttachStackTrace": false,
-    "Debug": true,
-    "DiagnosticLevel": "Warning",
-    "TracesSampleRate": 1.0,
-    "DefaultTags": {
-      "ServiceName": "EasySentry-WebApi(local)",
-      "Describe": "Gordon Hung Learning  Easy Sentry"
-    }
-  },
+
+### Configure
+
+```json
+"Sentry": {
+  "Dsn": "",
+  "SendDefaultPii": true,
+  "MaxRequestBodySize": "Always",
+  "MinimumBreadcrumbLevel": "Debug",
+  "MinimumEventLevel": "Information",
+  "AttachStackTrace": false,
+  "Debug": true,
+  "DiagnosticLevel": "Warning",
+  "TracesSampleRate": 1.0,
+  "DefaultTags": {
+    "ServiceName": "EasySentry-WebApi(local)",
+    "Describe": "Gordon Hung Learning  Easy Sentry"
+  }
+}
+```
+
+## Project structure
+
+```
+src/GHLearning.EasySentry.WebApi
+├─ Controllers/        InfoController, WeatherForecastController
+├─ Correlations/       CustomCorrelationIdProvider
+├─ Middlewares/        CorrelationMiddleware, SentryMiddleware
+└─ Program.cs
+```
+
+## Getting started
+
+Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a Sentry project. Put its DSN in `Sentry:Dsn` (use user secrets or an environment variable such as `Sentry__Dsn`; do not commit it).
+
+```bash
+dotnet build
+dotnet run --project src/GHLearning.EasySentry.WebApi
 ```
 
 ## Sources
-- [ASP.NET Core Set Up Sentry](https://docs.sentry.io/platforms/dotnet/guides/aspnetcore/)
-- [ASP.NET Core Set Up Tracing](https://docs.sentry.io/platforms/dotnet/guides/aspnetcore/tracing/)
+
+- [Set up Sentry for ASP.NET Core](https://docs.sentry.io/platforms/dotnet/guides/aspnetcore/)
+- [Set up tracing for ASP.NET Core](https://docs.sentry.io/platforms/dotnet/guides/aspnetcore/tracing/)
+
+## For AI agents
+
+See [AGENTS.md](AGENTS.md) for repository conventions and commands.
