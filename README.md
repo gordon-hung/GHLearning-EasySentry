@@ -1,6 +1,6 @@
 # ghlearning-easysentry
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easysentry/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easysentry)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -64,8 +64,11 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a Sentry
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasySentry.WebApi
 ```
+
+No Sentry project is needed for the tests: they never send events to Sentry.
 
 ## Sources
 

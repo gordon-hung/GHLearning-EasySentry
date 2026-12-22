@@ -1,6 +1,6 @@
 # ghlearning-easysentry
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easysentry/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easysentry)
 
 [English](README.md) | **繁體中文**
 
@@ -64,8 +64,11 @@ src/GHLearning.EasySentry.WebApi
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasySentry.WebApi
 ```
+
+執行測試不需要 Sentry 專案：測試不會將事件送到 Sentry。
 
 ## 參考來源
 

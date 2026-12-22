@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySentry.WebApi", "src\GHLearning.EasySentry.WebApi\GHLearning.EasySentry.WebApi.csproj", "{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySentry.WebApiTests", "tests\GHLearning.EasySentry.WebApiTests\GHLearning.EasySentry.WebApiTests.csproj", "{64D6CA82-213A-4C2D-BECD-F37524E87CAF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,12 +21,17 @@ Global
 		{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64D6CA82-213A-4C2D-BECD-F37524E87CAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64D6CA82-213A-4C2D-BECD-F37524E87CAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64D6CA82-213A-4C2D-BECD-F37524E87CAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64D6CA82-213A-4C2D-BECD-F37524E87CAF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{64D6CA82-213A-4C2D-BECD-F37524E87CAF} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {77C38AE2-BF95-4EEC-92C0-8D6E49C59570}
