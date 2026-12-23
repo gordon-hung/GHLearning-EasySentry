@@ -28,7 +28,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\..\src\GHLearning.EasySentry.WebApi\GHLearning.EasySentry.WebApi.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.SentrySample.WebApi\GHLearning.SentrySample.WebApi.csproj" />
 	</ItemGroup>
 
 </Project>

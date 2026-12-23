@@ -5,11 +5,11 @@ VisualStudioVersion = 17.13.35818.85
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySentry.WebApi", "src\GHLearning.EasySentry.WebApi\GHLearning.EasySentry.WebApi.csproj", "{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.SentrySample.WebApi", "src\GHLearning.SentrySample.WebApi\GHLearning.SentrySample.WebApi.csproj", "{112EA56E-0DCB-02CC-6BE2-3D3BD25BA1D3}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySentry.WebApiTests", "tests\GHLearning.EasySentry.WebApiTests\GHLearning.EasySentry.WebApiTests.csproj", "{64D6CA82-213A-4C2D-BECD-F37524E87CAF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.SentrySample.WebApiTests", "tests\GHLearning.SentrySample.WebApiTests\GHLearning.SentrySample.WebApiTests.csproj", "{64D6CA82-213A-4C2D-BECD-F37524E87CAF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

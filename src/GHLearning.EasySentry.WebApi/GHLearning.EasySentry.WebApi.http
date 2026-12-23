@@ -1,6 +1,0 @@
-@GHLearning.EasySentry.WebApi_HostAddress = http://localhost:5179
-
-GET {{GHLearning.EasySentry.WebApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

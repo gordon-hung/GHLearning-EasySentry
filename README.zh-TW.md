@@ -1,6 +1,6 @@
-# ghlearning-easysentry
+# ghlearning-sentry-sample
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easysentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easysentry) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easysentry/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easysentry)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-sentry-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-sentry-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-sentry-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-sentry-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-sentry-sample)
 
 [English](README.md) | **繁體中文**
 
@@ -42,8 +42,8 @@ app.UseSentryTracing(); // 啟用 Sentry 追蹤
   "DiagnosticLevel": "Warning",
   "TracesSampleRate": 1.0,
   "DefaultTags": {
-    "ServiceName": "ghlearning-easysentry-webapi-local",
-    "Describe": "Gordon Hung Learning  Easy Sentry"
+    "ServiceName": "ghlearning-sentry-sample-webapi-local",
+    "Describe": "Gordon Hung Learning Sentry Sample"
   }
 }
 ```
@@ -51,7 +51,7 @@ app.UseSentryTracing(); // 啟用 Sentry 追蹤
 ## 專案結構
 
 ```
-src/GHLearning.EasySentry.WebApi
+src/GHLearning.SentrySample.WebApi
 ├─ Controllers/        InfoController、WeatherForecastController
 ├─ Correlations/       CustomCorrelationIdProvider
 ├─ Middlewares/        CorrelationMiddleware、SentryMiddleware
@@ -65,7 +65,7 @@ src/GHLearning.EasySentry.WebApi
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.EasySentry.WebApi
+dotnet run --project src/GHLearning.SentrySample.WebApi
 ```
 
 執行測試不需要 Sentry 專案：測試不會將事件送到 Sentry。

@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.EasySentry.WebApi.Controllers;
+namespace GHLearning.SentrySample.WebApi.Controllers;
 
 [ApiController]
 [Route("[controller]")]

@@ -9,7 +9,7 @@
       "applicationUrl": "http://localhost:5179",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development",
-        "ServiceName": "ghlearning-easysentry-webapi-local"
+        "ServiceName": "ghlearning-sentry-sample-webapi-local"
       }
     },
     "https": {
@@ -20,7 +20,7 @@
       "applicationUrl": "https://localhost:7207;http://localhost:5179",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development",
-        "ServiceName": "ghlearning-easysentry-webapi-local"
+        "ServiceName": "ghlearning-sentry-sample-webapi-local"
       }
     }
   }
